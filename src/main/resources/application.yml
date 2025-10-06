@@ -1,0 +1,11 @@
+server:
+  port: 8000
+
+downstream:
+  api:
+    baseurl: http://localhost:8080
+
+logging:
+  level:
+    org.springframework.ws: DEBUG
+    com.example.adapter: DEBUG
